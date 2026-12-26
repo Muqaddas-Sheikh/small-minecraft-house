@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minecraft House Building Blog for Beginners | [Site Name]</title>
+<meta name="description" content="Beginner-friendly Minecraft house tutorials with material lists and simple steps.">
+<style>
+:root{--bg:#fbfaf6;--ink:#2e2118;--wood:#8a5a32;--plank:#efe1c8;--green:#2f6b35;--card:#fff}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font:17px/1.65 system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--green)}
+:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+.wrap{max-width:1080px;margin:auto;padding:0 20px}
+header{position:sticky;top:0;z-index:9;background:var(--card);border-bottom:6px solid var(--wood)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;min-height:64px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:1.25rem;color:var(--ink);text-decoration:none}
+nav a{color:var(--ink);text-decoration:none;margin-left:20px}
+#menu{display:none;font:inherit;padding:6px 12px;border:2px solid var(--wood);background:none;color:var(--ink);border-radius:4px}
+h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.1;margin-bottom:18px}
+h2{font-size:clamp(1.5rem,4vw,2.1rem);line-height:1.2;margin-bottom:12px}
+p{max-width:65ch}
+section{padding:56px 0}
+.alt{background:var(--plank)}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+ul,ol{padding-left:22px;margin:16px 0}
+.btn{display:inline-block;background:var(--green);color:#fff;text-decoration:none;padding:11px 20px;border-radius:4px;border:2px solid var(--green);font-weight:600;margin:6px 8px 0 0}
+.btn.line{background:none;color:var(--green)}
+.ph{position:relative;aspect-ratio:4/3;background:var(--plank);border:2px dashed var(--wood);display:grid;place-items:center;text-align:center;padding:12px;font-size:.85rem;overflow:hidden;word-break:break-word}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:22px;margin:28px 0}
+article{background:var(--card);border:1px solid #e3d5bc;border-radius:8px;box-shadow:0 3px 10px #2e211814;overflow:hidden}
+article .in{padding:16px}
+article .ph{border-width:0 0 2px}
+.box{background:var(--card);border:2px solid var(--wood);border-radius:8px;padding:20px;margin:24px 0;max-width:640px}
+.mats{list-style:none;padding:0;columns:2 180px}
+input{accent-color:var(--green);margin-right:8px}
+.steps li{margin-bottom:8px;max-width:65ch}
+details{background:var(--card);border:1px solid #e3d5bc;border-radius:6px;padding:14px 16px;margin-bottom:10px;max-width:760px}
+summary{cursor:pointer;font-weight:600}
+footer{background:var(--ink);color:#fff;padding:36px 0;font-size:.95rem}
+footer a{color:#fff;margin-right:18px}
+footer p{margin-top:14px}
+@media(max-width:780px){
+.hero{grid-template-columns:1fr}
+#menu{display:block}
+nav{display:none;width:100%;padding-bottom:12px}
+nav.open{display:block}
+nav a{display:block;margin:0;padding:8px 0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+header{background:#262423;border-bottom:4px solid #3c8527}
+.logo,nav a,#menu{color:#fff}
+#menu{border-color:#fff}
+#home{background:#262423;color:#fff}
+#home .btn{background:#3c8527;border-color:#3c8527;box-shadow:inset 0 -4px #1d4d13}
+#home .btn.line{background:none;border-color:#fff;box-shadow:none;color:#fff}
+.btn{background:#3c8527;border-color:#3c8527}
+.btn.line{color:#fff}
+:root{--bg:#262423;--ink:#f2efe9;--wood:#3c8527;--plank:#1e1c1b;--card:#312e2c;--green:#7ccf5a;color-scheme:dark}
+article,details{border-color:#46413e}
+header{background:#1a1918}
+footer{background:#161514;color:#f2efe9}
+.actions{display:flex;gap:12px;justify-content:center;width:100%;max-width:460px;margin-top:8px}
+.actions .btn{flex:1;margin:0;text-align:center;display:flex;align-items:center;justify-content:center}
+.heroimg .wrap{align-items:center;text-align:center;width:100%}
+@media(min-width:781px){.heroimg h1,.heroimg .actions{width:460px;margin-left:0;margin-right:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="index.html#home">[Site Name]</a>
+<button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav"><a href="index.html#home">Home</a><a href="index.html#easy">House Ideas</a><a href="index.html#styles">Designs</a><a href="index.html#materials">Survival</a><a href="index.html#steps">Tutorial</a><a href="blog.html">Blog</a><a href="index.html#about">About</a></nav>
+</div></header>
+<main>
+<section id="home"><div class="wrap"><h1>Minecraft House Building Blog</h1><p>Simple tutorials for beginners, with block counts and clear steps.</p></div></section>
+<section><div class="wrap"><div class="grid"><article><div class="in"><h3>How to Build a Minecraft House Step by Step</h3><p>A 7x7 oak house for your first nights in survival.</p><a class="btn" href="#first-house">Read the tutorial</a></div></article></div></div></section>
+<section class="alt" id="first-house"><div class="wrap">
+<h2>How to Build a Minecraft House Step by Step</h2>
+<p>This 7x7 oak house has a 5x5 room inside, enough for a bed, crafting table, furnace and two chests.</p>
+<div class="box"><h3>Materials</h3><ul><li>103 oak planks (49 floor, 54 walls)</li><li>12 oak logs</li><li>49 oak slabs</li><li>4 glass panes</li><li>1 oak door</li><li>4 torches</li></ul></div>
+<ol class="steps">
+<li>Lay a 7x7 floor with 49 planks.</li>
+<li>On each corner of the floor, stack 3 logs.</li>
+<li>Fill the walls between the corners, 3 blocks high. Leave a 2-block doorway in the front.</li>
+<li>Leave one window gap in each wall at eye level and add glass panes.</li>
+<li>Cover the top with 49 slabs as a flat roof.</li>
+<li>Place the door and torches, then add your bed and chests.</li>
+</ol>
+<div class="ph" style="max-width:640px">small-minecraft-house-tutorial.jpg<img src="small-minecraft-house-tutorial.jpg" alt="finished 7x7 oak Minecraft house with flat slab roof" onerror="this.remove()"></div>
+</div></section>
+</main>
+<footer id="about"><div class="wrap">
+<strong>[Site Name]</strong><br>
+<a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy Policy</a>
+<p>This is a fan-made guide site. It is not an official Minecraft product and is not approved by or associated with Mojang or Microsoft. Minecraft is a trademark of Mojang AB.</p>
+</div></footer>
+<script>
+const $=id=>document.getElementById(id);
+$('menu').onclick=()=>$('menu').setAttribute('aria-expanded',$('nav').classList.toggle('open'));
+$('nav').onclick=()=>{$('nav').classList.remove('open');$('menu').setAttribute('aria-expanded',false)};
+</script>
+</body>
+</html>
