@@ -98,6 +98,15 @@ footer a{color:#7cfc00}
 input{accent-color:#7cfc00}
 :focus-visible{outline-color:#7cfc00}
 @media(max-width:780px){.heroimg::after{background:rgba(0,0,0,.6)}}
+
+/* Card image frame + hero fade 2026-12-27 */
+article .ph{aspect-ratio:16/9;background:#000;border:0;border-bottom:3px solid #7cfc00;overflow:hidden;padding:0}
+article .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;display:block}
+.heroimg{background:#000}
+.heroimg img{object-fit:cover;-webkit-mask-image:linear-gradient(90deg,transparent,#000 18%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 18%,#000 88%,transparent)}
+.cardsteps{margin-top:12px}
+.cardsteps summary{list-style:none}
+.cardsteps summary::-webkit-details-marker{display:none}
 </style>
 </head>
 <body>
@@ -147,7 +156,7 @@ input{accent-color:#7cfc00}
 <h2>Free Material List With Every Build</h2>
 <p>No guessing and no locked lists. Every small house on this site shows the full material list in plain text before you start, so you know exactly what to gather.</p>
 <div class="box"><h3>Example material list</h3><ul class="mats" id="mats"></ul></div>
-<ul><li>Exact block count, nothing hidden</li><li>Common survival blocks first, fancy blocks optional</li><li>Swap ideas if you do not have a block yet (e.g. spruce instead of oak)</li></ul>
+<ul><li>Approx block count for each house, nothing hidden</li><li>Common survival blocks first, fancy blocks optional</li><li>Swap ideas if you do not have a block yet (e.g. spruce instead of oak)</li></ul>
 </div></section>
 <section class="alt" id="faq"><div class="wrap">
 <h2>Small Minecraft House — Common Questions</h2>
@@ -172,13 +181,13 @@ $('menu').onclick=()=>$('menu').setAttribute('aria-expanded',$('nav').classList.
 $('nav').onclick=()=>{$('nav').classList.remove('open');$('menu').setAttribute('aria-expanded',false)};
 // name | size | difficulty | time | best for | image file
 $('cards').innerHTML=[
-['Cozy Oak Starter House','7x7','Easy','15-20 min','survival first base','oak-starter'],
-['Simple Stone Cottage','8x6','Easy','15 min','cheap materials','stone-cottage'],
-['Small Wooden Cabin','7x9','Easy','20 min','forest biome look','oak-cabin'],
-['Tiny Modern House','9x7','Easy-Medium','25 min','glass and quartz look','modern'],
-['Small Survival Base House','8x8','Easy','20 min','storage and bed inside','survival-base'],
-['Cute Spruce Cottage','7x7','Easy','15-20 min','cozy roof design','spruce-cottage']
-].map(([n,s,d,t,b,f])=>`<article><div class="ph">small-minecraft-house-${f}.jpg<img src="small-minecraft-house-${f}.jpg" alt="${n.toLowerCase()} small minecraft house build" loading="lazy" onerror="this.remove()"></div><div class="in"><h3>${n}</h3><p>Size: ${s}<br>Difficulty: ${d}<br>Build time: ${t}<br>Best for: ${b}</p><a class="btn" href="#materials">View Steps + Materials</a></div></article>`).join('');
+['Cozy Oak Starter House','7x7','Easy','15-20 min','survival first base','oak-starter','Approx materials: oak planks x120, oak logs x24, cobblestone x64, glass panes x18, oak stairs x20, door x1, torches x8','Lay a 7x7 floor, raise log corners, fill walls 3 high, add a stair roof, then door, windows and torches.'],
+['Simple Stone Cottage','8x6','Easy','15 min','cheap materials','stone-cottage','Approx materials: cobblestone x140, oak planks x60, oak logs x16, glass panes x14, oak stairs x24, door x1, torches x8','Lay an 8x6 floor, build cobblestone walls, leave door and window gaps, add a wooden stair roof and light it well.'],
+['Small Wooden Cabin','7x9','Easy','20 min','forest biome look','oak-cabin','Approx materials: oak logs x40, oak planks x150, cobblestone x40, glass panes x16, oak stairs x36, door x1, torches x10','Mark a 7x9 floor, raise tall log corners, fill plank walls, build a steep stair roof, then windows, door and torches.'],
+['Tiny Modern House','9x7','Easy-Medium','25 min','glass and quartz look','modern','Approx materials: white concrete or quartz x110, glass blocks x36, oak planks x40, slabs x63, door x1, torches x8','Lay a 9x7 floor, build clean white walls with big glass sections, add a flat slab roof, then door and lighting.'],
+['Small Survival Base House','8x8','Easy','20 min','storage and bed inside','survival-base','Approx materials: oak planks x130, cobblestone x90, oak logs x20, glass panes x12, oak stairs x32, door x1, torches x12, chests x4','Build an 8x8 base with a stone lower wall, plank upper walls, stair roof, storage wall inside and torches all around.'],
+['Cute Spruce Cottage','7x7','Easy','15-20 min','cozy roof design','spruce-cottage','Approx materials: spruce planks x120, spruce logs x24, cobblestone x50, glass panes x16, spruce stairs x36, door x1, torches x8','Lay a 7x7 floor, raise spruce log corners, fill walls, add a steep spruce stair roof, flower boxes, door and torches.']
+].map(([n,s,d,tm,b,f,m,st])=>`<article><div class="ph"><img src="small-minecraft-house-${f}.jpg" alt="${n.toLowerCase()} small minecraft house build" loading="lazy" onerror="this.remove()"></div><div class="in"><h3>${n}</h3><p>Size: ${s}<br>Difficulty: ${d}<br>Build time: approx ${tm}<br>Best for: ${b}</p><details class="cardsteps"><summary class="btn">View Steps + Materials</summary><p style="margin-top:10px">${m}</p><p>${st}</p></details></div></article>`).join('');
 $('mats').innerHTML=['Oak Planks x120','Oak Logs x24','Cobblestone x64','Glass Panes x18','Oak Stairs x20','Oak Door x1','Torches x8','Bed x1','Crafting Table x1','Furnace x1','Chest x2'].map(m=>`<li><label><input type="checkbox">${m}</label></li>`).join('');
 $('cats').innerHTML=[
 ['Cozy Houses','warm wood, small windows, cottage feeling'],
