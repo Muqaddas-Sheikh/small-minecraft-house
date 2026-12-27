@@ -76,13 +76,35 @@ footer{background:#161514;color:#f2efe9}
 .actions .btn{flex:1;margin:0;text-align:center;display:flex;align-items:center;justify-content:center}
 .heroimg .wrap{align-items:center;text-align:center;width:100%}
 @media(min-width:781px){.heroimg h1,.heroimg .actions{width:460px;margin-left:0;margin-right:auto}}
+
+/* Black + parrot green theme 2026-12-27 */
+:root{--bg:#050805;--ink:#f4fff0;--wood:#7cfc00;--plank:#0d1a0d;--card:#101510;--green:#7cfc00;color-scheme:dark}
+body{background:#050805;color:#f4fff0}
+header{background:#000;border-bottom:4px solid #7cfc00}
+.logo,nav a,#menu{color:#fff}
+nav a:hover{color:#7cfc00}
+#menu{border-color:#7cfc00}
+#home,.heroimg{background:#000;color:#fff}
+.heroimg::after{background:linear-gradient(90deg,#000 30%,rgba(0,0,0,.35) 60%,rgba(0,0,0,.2))}
+section{background:#050805}
+.alt{background:#0d1a0d}
+article,details,.box{background:#101510;border-color:#2a3d2a;color:#f4fff0}
+h1,h2,h3{color:#fff}
+a{color:#7cfc00}
+.btn,.heroimg .btn,#home .btn{background:#7cfc00;border-color:#7cfc00;color:#000;box-shadow:none;font-weight:700}
+.btn.line,.heroimg .btn.line,#home .btn.line{background:rgba(0,0,0,.4);border-color:#7cfc00;color:#7cfc00}
+footer{background:#000;color:#f4fff0;border-top:4px solid #7cfc00}
+footer a{color:#7cfc00}
+input{accent-color:#7cfc00}
+:focus-visible{outline-color:#7cfc00}
+@media(max-width:780px){.heroimg::after{background:rgba(0,0,0,.6)}}
 </style>
 </head>
 <body>
 <header><div class="wrap">
 <a class="logo" href="#home">[Site Name]</a>
 <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav"><a href="#home">Home</a><a href="#easy">House Ideas</a><a href="minecraft-house-designs.html">Designs</a><a href="#materials">Survival</a><a href="#steps">Tutorial</a><a href="blog.html">Blog</a><a href="#about">About</a></nav>
+<nav id="nav"><a href="#home">Home</a><a href="#styles">Designs</a><a href="#easy">House Ideas</a><a href="#steps">Tutorial</a><a href="#materials">Materials</a><a href="blog.html">Blog</a><a href="#about">About</a></nav>
 </div></header>
 
 <main>
@@ -95,21 +117,17 @@ footer{background:#161514;color:#f2efe9}
 <p>Looking for Minecraft house ideas that still look good? You are in the right place. Here you will find simple house ideas for beginners and survival players, with a focus on small houses that are quick to build. Every build is free to follow — no membership, no lock, and no mod to install. Pick a house, check the free material list, gather your blocks, and build it step by step.</p>
 <ul><li>Easy builds for beginners</li><li>Free material list with every house</li><li>Size, difficulty and build time on every card</li><li>Works for survival and creative, Java and Bedrock</li></ul>
 </div></section>
-
-<section class="alt" id="easy"><div class="wrap">
+<section class="alt" id="styles"><div class="wrap">
+<h2>Browse Small Houses by Style</h2>
+<p>Choose the look you like. Each category collects small builds in that style, all with free materials and easy steps.</p>
+<div class="grid" id="cats"></div>
+</div></section>
+<section id="easy"><div class="wrap">
 <h2>Easy Small Minecraft Houses for Beginners</h2>
 <p>Start with a house you can finish in one play session. These easy small builds use common blocks like oak wood, cobblestone and glass, so you can build them early in survival without hunting for rare materials.</p>
 <div class="grid" id="cards"></div>
 <a href="minecraft-house-designs.html">See all minecraft house designs</a> · <a href="small-minecraft-house.html">Small minecraft house builds</a>
 </div></section>
-
-<section id="materials"><div class="wrap">
-<h2>Free Material List With Every Build</h2>
-<p>No guessing and no locked lists. Every small house on this site shows the full material list in plain text before you start, so you know exactly what to gather.</p>
-<div class="box"><h3>Example material list</h3><ul class="mats" id="mats"></ul></div>
-<ul><li>Exact block count, nothing hidden</li><li>Common survival blocks first, fancy blocks optional</li><li>Swap ideas if you do not have a block yet (e.g. spruce instead of oak)</li></ul>
-</div></section>
-
 <section class="alt" id="steps"><div class="wrap">
 <h2>Build It Step by Step</h2>
 <p>Every house guide breaks the build into small, clear steps. Follow them in order and your small house will come together without confusion.</p>
@@ -125,19 +143,13 @@ footer{background:#161514;color:#f2efe9}
 <div class="box"><h3>Beginner tips</h3><ul><li>Build during the day in survival, or sleep first and build in the morning.</li><li>Keep extra torches so mobs do not spawn inside your house.</li><li>A small house is easier to light, defend and expand later.</li></ul></div>
 <a href="blog.html#first-house">New to building? Read the Minecraft house tutorial</a>
 </div></section>
-
-<section id="styles"><div class="wrap">
-<h2>Browse Small Houses by Style</h2>
-<p>Choose the look you like. Each category collects small builds in that style, all with free materials and easy steps.</p>
-<div class="grid" id="cats"></div>
+<section id="materials"><div class="wrap">
+<h2>Free Material List With Every Build</h2>
+<p>No guessing and no locked lists. Every small house on this site shows the full material list in plain text before you start, so you know exactly what to gather.</p>
+<div class="box"><h3>Example material list</h3><ul class="mats" id="mats"></ul></div>
+<ul><li>Exact block count, nothing hidden</li><li>Common survival blocks first, fancy blocks optional</li><li>Swap ideas if you do not have a block yet (e.g. spruce instead of oak)</li></ul>
 </div></section>
-
-<section class="alt" id="why"><div class="wrap">
-<h2>Why Build a Small House?</h2>
-<ul><li>Faster to finish — most builds take 15 to 30 minutes.</li><li>Cheaper in survival — fewer blocks to gather.</li><li>Easier to light and keep safe from mobs.</li><li>Simple to expand later when you have more materials.</li><li>Looks neat in any biome: plains, forest, snow or desert edge.</li></ul>
-</div></section>
-
-<section id="faq"><div class="wrap">
+<section class="alt" id="faq"><div class="wrap">
 <h2>Small Minecraft House — Common Questions</h2>
 <details><summary>What is the easiest small Minecraft house to build?</summary><p>A simple 7x7 wooden house with a flat or stair roof is the easiest start. It uses common blocks, takes about 15 minutes, and gives you space for a bed, crafting table, furnace and chests.</p></details>
 <details><summary>How big should a small Minecraft house be?</summary><p>Most small houses are between 5x5 and 9x9 blocks. A 7x7 floor is a good balance — enough room inside, but still quick and cheap to build.</p></details>
